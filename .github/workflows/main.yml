@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartea mea de vizită - Sălcudeanu Vasile Ștefan</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #e6f2ff;
+        }
+
+        .card {
+            background-color: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+            padding: 30px 25px;
+            width: 350px;
+            text-align: center;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card h1 {
+            margin: 0 0 10px 0;
+            font-size: 24px;
+            color: #003366;
+        }
+
+        .card p {
+            margin: 5px 0;
+            font-size: 16px;
+            color: #333;
+        }
+
+        .card a {
+            color: #007BFF;
+            text-decoration: none;
+        }
+
+        .card a:hover {
+            text-decoration: underline;
+        }
+
+        .location {
+            margin-top: 10px;
+            font-style: italic;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Sălcudeanu Vasile Ștefan</h1>
+        <p>Inginer geodez - Persoană fizică autorizată ANCPI</p>
+        <p>Telefon: <a href="tel:+40741101987">0741 101 987</a></p>
+        <p>Email: <a href="mailto:topoterraserv@gmail.com">topoterraserv@gmail.com</a></p>
+        <p class="location">Luduș, jud. Mureș</p>
+    </div>
+</body>
+</html>
